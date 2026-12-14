@@ -8,11 +8,13 @@
 */
 
 // Add your code right below, good luck!
+const firstName = "Carlos";
+const lastName = "Steveson"; 
+const thisYear = 1965;
+const birthYear = 1947;
+const greeting = `Hello my name is ${firstName} ${lastName} and I am ${thisYear-birthYear} year old.`;
 
-
-
-
-
+console.log(greeting);
 // Do not change this
 module.exports = {
   firstName: typeof firstName === 'undefined' ? undefined : firstName,
